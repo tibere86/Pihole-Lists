@@ -13,4 +13,4 @@ info.cspserver.net
 diagnostics.huedatastore.com
 test.huedatastore.com
 data.meethue.com
-h64.online-metrix.net
+||online-metrix.net^

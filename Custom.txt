@@ -4,10 +4,6 @@ androidtvchannels-pa.googleapis.com
 debug.opendns.com
 femetrics.grammarly.io
 f-log-win-extension.grammarly.io
-mask.icloud.com
-mask.apple-dns.net
-mask-h2.icloud.com
-use-application-dns.net
 log.samsunghrm.com
 info.cspserver.net
 diagnostics.huedatastore.com
